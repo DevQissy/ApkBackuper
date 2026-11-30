@@ -1,0 +1,160 @@
+<resources>
+
+    <!-- Search -->
+    <string name="search_hint">جستجوی برنامه...</string>
+    <string name="clear_search">پاک کردن</string>
+
+    <!-- Path bar -->
+    <string name="backup_path">حافظه داخلی/Download/BackApp/</string>
+
+    <!-- Top bar -->
+    <string name="menu_more">بیشتر</string>
+    <string name="menu_help">راهنما</string>
+    <string name="menu_support">پشتیبانی</string>
+
+    <!-- Permission dialogs -->
+    <string name="permission_install_title">دسترسی نصب برنامه</string>
+    <string name="permission_install_message">برای نصب برنامه‌های بکاپ گرفته شده، اجازه‌ی «نصب برنامه‌های ناشناس» را برای BackApp فعال کنید. وارد تنظیمات شوید، گزینه‌ی «مجاز است» را روشن کنید و به برنامه برگردید.</string>
+    <string name="permission_storage_title">دسترسی به حافظه</string>
+    <string name="permission_storage_message">برای ذخیره فایل‌های بکاپ در حافظه دستگاه، دسترسی «مدیریت همه فایل‌ها» را به BackApp بدهید.</string>
+    <string name="permission_settings_button">تنظیمات</string>
+    <string name="permission_continue_without">ادامه بدون دسترسی</string>
+    <string name="permission_settings_unavailable">صفحه تنظیمات روی این دستگاه باز نشد.</string>
+
+    <!-- Help dialog -->
+    <string name="help_title">راهنما</string>
+    <string name="help_section_backup_title">پشتیبان‌گیری تکی</string>
+    <string name="help_section_backup_desc">روی آیکون پشتیبان‌گیری کنار هر برنامه کلیک کنید.</string>
+    <string name="help_section_multi_title">پشتیبان‌گیری گروهی</string>
+    <string name="help_section_multi_desc">روی یک اپلیکیشن نگه دارید تا صفحه به حالت چند انتخابی تغییر کند. سپس گزینه‌های مورد نظر را انتخاب کرده و دکمه بکاپ گروهی را بزنید.</string>
+    <string name="help_section_versions_title">نسخه‌های پشتیبان</string>
+    <string name="help_section_versions_desc">نسخه‌های پشتیبان‌گیری شده از بخش «بکاپ‌ها» در صفحه اصلی برنامه در دسترس است. همچنین می‌توانید با مراجعه به مسیر:\nحافظه داخلی/Download/BackApp/\nدر فایل منیجر، کنترل بیشتری روی نسخه پشتیبان داشته باشید.</string>
+    <string name="help_section_format_title">فرمت ذخیره‌سازی</string>
+    <string name="help_section_format_desc">فایل‌های پشتیبان با فرمت‌های APK و APKS ذخیره می‌شوند. برنامه‌هایی که به Split APK نیاز دارند به صورت یک فایل APKS کامل ذخیره می‌شوند تا قابل نصب باشند.</string>
+    <string name="help_confirm_button">متوجه شدم</string>
+
+    <!-- Support dialog -->
+    <string name="support_title">پشتیبانی</string>
+    <string name="support_message">در صورت بروز خطای نرم افزاری در اپلیکیشن، لطفاً هنگام گزارش مشکل، نسخه اپلیکیشن و مدل گوشی خود را در پیام بنویسید.</string>
+    <string name="support_continue_button">ادامه</string>
+    <string name="support_cancel_button">انصراف</string>
+    <string name="support_email_subject">پشتیبانی بکاپ</string>
+
+    <!-- Multi-select mode -->
+    <string name="multi_select_cancel">لغو</string>
+    <string name="multi_select_backup">انتخاب</string>
+    <string name="multi_select_backing_up">در حال پشتیبان گیری...</string>
+
+    <!-- Loading -->
+    <string name="loading_text">درحال بارگذاری...</string>
+
+    <!-- Empty states -->
+    <string name="empty_backups_title">هنوز پشتیبانی نگرفتی</string>
+    <string name="empty_backups_subtitle">از برنامه‌ها پشتیبان بگیر تا اینجا نمایش داده شوند</string>
+    <string name="empty_search_result">نتیجه‌ای یافت نشد</string>
+    <string name="empty_user_apps">برنامه کاربری نیست</string>
+    <string name="empty_system_apps">برنامه سیستمی نیست</string>
+    <string name="empty_apps">برنامه‌ای نیست</string>
+
+    <!-- Chips -->
+    <string name="chip_all">همه</string>
+    <string name="chip_user">کاربر</string>
+    <string name="chip_system">سیستم</string>
+    <string name="chip_backups">پشتیبان ها</string>
+
+    <!-- AppCardGlass -->
+    <string name="app_selected">انتخاب شده</string>
+    <string name="app_select">انتخاب</string>
+    <string name="backup_action">پشتیبان</string>
+    <string name="error_action">خطا</string>
+
+    <!-- BackupFileCard -->
+    <string name="install_action">نصب</string>
+    <string name="share_action">اشتراک‌گذاری</string>
+    <string name="delete_action">حذف</string>
+    <string name="version_format">نسخه %s • %s</string>
+    <string name="delete_dialog_title">حذف پشتیبان</string>
+    <string name="delete_dialog_message">آیا از حذف پشتیبان %s اطمینان دارید؟</string>
+    <string name="delete_confirm">حذف</string>
+    <string name="delete_cancel">انصراف</string>
+
+    <!-- ApkInstaller -->
+    <string name="install_starting">شروع فرایند نصب...</string>
+    <string name="install_creating_session">ایجاد نشست نصب...</string>
+    <string name="install_writing_apk">نوشتن فایل APK...</string>
+    <string name="install_copying_file">کپی فایل... %d%%</string>
+    <string name="install_committing">ثبت نشست نصب...</string>
+    <string name="install_waiting_system">منتظر تأیید سیستم...</string>
+    <string name="install_waiting_user_confirmation">منتظر تأیید کاربر...</string>
+    <string name="install_extracting">استخراج %d فایل...</string>
+    <string name="install_extracting_archive">در حال خواندن آرشیو APKS...</string>
+    <string name="install_staging_file">آماده‌سازی %s...</string>
+    <string name="install_copying_split">کپی %s (%d/%d)</string>
+    <string name="install_installing">در حال نصب... %d%%</string>
+    <string name="install_split_progress">در حال نصب... %d%%</string>
+    <string name="install_error_prefix">خطا در نصب: </string>
+    <string name="install_success_single">نصب با موفقیت انجام شد</string>
+    <string name="install_success_split">نصب Split APK با موفقیت انجام شد</string>
+    <string name="install_failed">نصب ناموفق بود</string>
+    <string name="install_failed_unknown">نصب ناموفق: خطای ناشناخته</string>
+    <string name="install_failed_message">نصب ناموفق: %s</string>
+    <string name="install_permission_missing">دسترسی نصب وجود ندارد. در تنظیمات، «نصب برنامه‌های ناشناس» را برای BackApp مجاز کنید و دوباره تلاش کنید.</string>
+    <string name="install_corrupted_file">فایل بکاپ خراب است یا APK معتبری نیست.</string>
+    <string name="install_no_apk_in_archive">این فایل APKS هیچ فایل APK ای ندارد.</string>
+    <string name="install_split_missing_base">این بکاپ APKS ناقص است (base.apk وجود ندارد). لطفاً بکاپ را دوباره بگیرید.</string>
+    <string name="install_failed_missing_split">این فایل APK تکی مربوط به برنامه‌ای است که به Split APK نیاز دارد و قابل نصب نیست. لطفاً با همین نسخه از BackApp دوباره بکاپ بگیرید.</string>
+    <string name="install_failed_blocked">نصب توسط دستگاه یا سیاست امنیتی مسدود شد.</string>
+    <string name="install_failed_conflict">نصب به دلیل تضاد با نسخه‌ی نصب‌شده (تفاوت امضا یا نسخه) انجام نشد.</string>
+    <string name="install_failed_incompatible">این برنامه با این دستگاه سازگار نیست.</string>
+    <string name="install_failed_storage">فضای کافی برای نصب این برنامه وجود ندارد.</string>
+    <string name="install_cancelled">نصب لغو شد.</string>
+    <string name="install_confirm_missing">سیستم صفحه‌ی تأیید نصب را در اختیار برنامه قرار نداد.</string>
+    <string name="install_confirm_open_failed">صفحه‌ی تأیید نصب باز نشد: %s</string>
+    <string name="install_already_running">این بکاپ در حال نصب است.</string>
+    <string name="install_timeout">نتیجه‌ی نصب از سوی سیستم گزارش نشد. لطفاً دوباره تلاش کنید.</string>
+    <string name="install_failed_user_restricted">دستگاه اجازه‌ی نصب نداد (محدودیت MIUI/ColorOS). گزینه‌ی «نصب از طریق USB» را فعال کنید یا بهینه‌سازی MIUI را خاموش کنید و دوباره تلاش کنید.</string>
+    <string name="install_failed_test_only">این APK فقط برای تست است و روی دستگاه عادی نصب نمی‌شود.</string>
+    <string name="install_permission_dialog_title">نیاز به دسترسی نصب</string>
+    <string name="install_permission_dialog_message">برای نصب این بکاپ، اجازه‌ی «نصب برنامه‌های ناشناس» را به BackApp بدهید. وارد تنظیمات شوید، گزینه‌ی «مجاز است» را روشن کنید و برگردید؛ نصب به‌صورت خودکار ادامه می‌یابد.</string>
+    <string name="badge_split">APKS</string>
+
+    <!-- باز کردن فایل apks/apkm/xapk از فایل‌منیجر -->
+    <string name="import_reading_file">در حال خواندن فایل انتخاب‌شده...</string>
+    <string name="import_failed">خواندن فایل انتخاب‌شده انجام نشد: %s</string>
+    <string name="unsupported_file_type">فقط فایل‌های APK، APKS، APKM و XAPK با این برنامه باز می‌شوند.</string>
+    <string name="external_install_title">نصب فایل انتخاب‌شده</string>
+    <string name="external_install_subtitle">این فایل از بیرون برنامه باز شده است</string>
+
+    <!-- AppBackupViewModel -->
+    <string name="error_loading_apps">خطا: %s</string>
+    <string name="backup_starting">شروع پشتیبان گیری...</string>
+    <string name="backup_complete_summary">پایان پشتیبان گیری (%d موفق, %d ناموفق)</string>
+    <string name="backup_success_toast">پشتیبان %s موفق بود</string>
+    <string name="error_occurred">خطا: %s</string>
+    <string name="please_backup_first">ابتدا پشتیبان بگیرید</string>
+    <string name="file_corrupted">فایل خراب است</string>
+    <string name="preparing_file">آماده‌سازی فایل...</string>
+    <string name="extracting_file">در حال استخراج فایل...</string>
+    <string name="sending_to_installer">در حال ارسال به نصب‌کننده...</string>
+    <string name="waiting_for_system">منتظر تأیید سیستم...</string>
+    <string name="delete_success_toast">حذف شد</string>
+    <string name="delete_failed">حذف فایل انجام نشد.</string>
+    <string name="share_error">اشتراک‌گذاری فایل انجام نشد: %s</string>
+    <string name="backup_dir_unavailable">ساخت پوشه‌ی بکاپ امکان‌پذیر نیست:\n%s</string>
+    <string name="backup_dir_not_writable">پوشه‌ی بکاپ قابل نوشتن نیست:\n%s</string>
+    <string name="backup_source_not_found">فایل‌های APK برنامه‌ی %s پیدا نشد</string>
+    <string name="backup_not_enough_space">فضای آزاد کافی برای این بکاپ وجود ندارد.</string>
+    <string name="backup_cannot_write">نوشتن فایل بکاپ انجام نشد: %s</string>
+    <string name="backup_split_base_missing">این برنامه از Split APK استفاده می‌کند اما base.apk پیدا نشد؛ بکاپ ساخته نشد.</string>
+    <string name="backup_failed">بکاپ ناموفق بود: %s</string>
+
+    <!-- Three-dot menu -->
+    <string name="menu_rate">امتیاز به برنامه</string>
+
+    <!-- Rate dialog -->
+    <string name="rate_dialog_title">امتیاز به برنامه</string>
+    <string name="rate_dialog_message">در صورتی که از عملکرد این برنامه رضایت دارید، با ثبت امتیاز و نظر خود در فروشگاه مایکت، به ما در بهبود کیفیت برنامه کمک کنید.</string>
+    <string name="rate_confirm_button">ثبت امتیاز</string>
+    <string name="rate_cancel_button">بعداً</string>
+    <string name="rate_myket_not_installed">جهت ثبت امتیاز و نظر، لطفاً فروشگاه مایکت را نصب کنید</string>
+</resources>
