@@ -1,6 +1,5 @@
 # ApkBackuper
 
-[فارسی](README.fa.md)
 
 An Android app that backs up the APKs of your installed apps, manages those backups, and installs APK files, including split packages (`.apks`, `.apkm`, `.xapk`).
 
